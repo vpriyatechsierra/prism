@@ -16,7 +16,7 @@
          body{
                 font-family: Arial, sans-serif;
                 background-color: #f4f4f4;
-                color: #333;
+                color: #201e1e;
          }
          .container {
              width: 80%;
@@ -25,6 +25,7 @@
           .Logo-Image {
               width: 150px;
               height: auto;
+           
           }
           nav ul {
               list-style-type: none;
@@ -32,40 +33,60 @@
           }
           nav ul li {
               display: inline;
-              margin-right: 20px;
+              margin-left: 2px;
+              gap: 20px;
           }
           nav ul li a {
               text-decoration: none;
               color: #333;
               font-weight: bold;
+              display: inline-block;
+          }
+          .menu{
+                display: flex;
+                justify-content: flex-end;
+                align-items: center;
+                padding: 1px 10px;
+                gap: 20px;
+                 
+              
+           
+                
           }
            .Banner {
-               background-color: #007BFF;
+               background-color:rgb(183, 43, 226);
                color: white;
-               padding: 50px 20px;
+               padding: 50px 50px;
+               display: flex;
+               width: 100%;
+               gap: 20px;
                text-align: center;
            }
             .Button {
                 display: inline-block;
                 padding: 10px 20px;
-                background-color: #28a745;
+                background-color: #54e28a;
                 color: white;
                 text-decoration: none;
-                border-radius: 5px;
+
+                font-weight: bold;
+                border-radius: 40px;
+                 
             }
              .Content {
                  display: flex;
-                 justify-content: space-between;
-                 padding: 20px 0;
+                 justify-content: center;
+                 padding: 35px 20px;
              }
               .Content-Box {
-                  width: 60%;
+                  width: 25%;
+                   
               }
                .right {
-                   width: 35%;
-                   background-color: #e9ecef;
-                   padding: 20px;
-                   border-radius: 5px;
+                   width: 20%;
+                   padding: 30px;
+                   border-radius: 2px;
+                   gap: 40px;
                }
 
      </style>
@@ -73,46 +94,56 @@
 </head>
 <body>
     <header>
-    
+    <pre>
         <img src="images/Logo.png" alt="Prism Logo" class="Logo-Image">
-          <nav>
-            <ul>
-              <li><a href="Home">Home</a></li>
-              <li><a href="About">About</a></li>
-              <li><a href="Contact Us">Contact Us</a></li>
-            </ul>
-        </nav>
+           <div class="menu"> 
+               <p>Home</p>
+              <p>About</p>
+              <p>Contact Us</p>
+           </div> 
+        </pre>
        </header>
        
-
+      <main>
        <!-- Banner -->
          <section class="Banner">
-          <h1 >Welcome To Prism, A Free Responsive Site Templatte By TEMPLATED</h1>
-          <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Eum earum deserunt aperiam eligendi soluta tempora simillique et facilis.</p>
-            <a href="#" class="Button">GET STARTED</a>
-            </section>
+         
+          <h1 >Welcome To Prism, A Free <br>Responsive Site Template By <br>TEMPLATED</h1>
+          <div class="right"> 
+          <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. <br>
+            Eum earum deserunt aperiam eligendi soluta <br> tempora simillique et facilis.</p>
+     
+            <a href="#" class="Button"> GET STARTED </a>
+           
+        </section>
        
         <!--content-->
         <section class="Content">
             <div class="Content-Box">
-                <h2 >Magna Fegugai adipisicing</h2>
-                <p>Lorem ipsum dolor sit amet consectetur adipiscing elit.
+                <h2 >Magna Fegugai adipisicing</h2><br>
+                <p>Lorem ipsum dolor sit amet consectetur adipiscing elit.<br>
                   Assumenda noids mangnam doloremque.
-                et, hic odio voluptates minima quia consequuntue sapiente ratione 
-                excepturi ipsum ad tempore cupiditate! Totam minus deserunt necesaitatibus amet.
+                et,<br> hic odio voluptates minima quia consequuntue sapiente <br>
+                excepturi ipsum ad tempore cupiditate! <br>Totam minus deserunt necesaitatibus amet.
 
             </p>
-                <a href="#" class="Button">LEARN MORE</a>
+            <br>
+                 <a href="#" class="Button"><center> LEARN MORE</center></a>
             </div>
             <div class="right">
                  <ul>
-                        <li>Lorem ipsum dolor sit amet </li>
-                    <li> consectetur adipiscing eli</li>
-                    <li>quam totam minus beatae</li>
-                    <li>preaesentium nude nihil cumque</li>
-                    <li>Reiciendies eius repellendus neque</li>
+                        <li><sapn>Hii! </sapn>Lorem ipsum dolor sit amet </li><br>
+                    <li> consectetur adipiscing eli</li><br>
+                    <li>quam totam minus beatae</li><br>
+                    <li>preaesentium nude nihil cumque</li><br>
+                    <li>Reiciendies eius repellendus </li><br>
                  </ul>
             </div>
         </section>
+        </main>
+        <footer>
+            <p style="text-align: center; padding: 20px; background-color: #333; color: white;">&copy; 2024 Prism Template. All rights reserved.</p>
+        </footer>
 </body>                     
-</html> 
+</html>
+ 
